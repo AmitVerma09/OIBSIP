@@ -1,0 +1,84 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-image: url(img.jpg);
+    background-size: cover;
+}
+
+.main h2 {
+    margin-top: 2px;
+    color: white;
+    height: 50px;
+    background-color: rgb(41, 36, 36);
+    text-align: left;
+    padding: 20px;
+}
+
+.btn {
+    color: white;
+    background-color: red;
+    height: 30px;
+    width: 150px;
+    margin-left: 1200px;
+}
+
+.navbar ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+
+.navbar {
+    background-color: white;
+    height: 50px;
+    padding: 20px;
+}
+
+.navbar input {
+    height: 30px;
+    width: 200px;
+    text-align: center;
+}
+
+.login {
+    margin-top: 10px;
+    margin-left: 10%;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 30px;
+}
+
+p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.last {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.last input {
+    height: 30px;
+    width: 200px;
+    text-align: center;
+}
+
+.last_btn {
+    margin-top: 30px;
+    height: 30px;
+    width: 150px;
+    text-align: center;
+    margin-left: 45%;
+    background-color: brown;
+}
